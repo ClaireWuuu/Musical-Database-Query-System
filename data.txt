@@ -1,0 +1,148 @@
+KE19481230;Kiss Me Kate;1948-12-30;Alfred Drake;New Century Theatre;4.1
+KE19520708;Kiss Me Kate;1952-07-08;Holly Harris;Broadway Theatre;4.2
+KE19991118;Kiss Me Kate;1999-11-18;Marin Mazzie;Martin Beck Theatre;4.7
+SC19490407;South Pacific;1949-04-07;Mary Martin;Majestic Theatre（19536Broadway Theatre）;4.3
+SC19550504;South Pacific;1955-05-04;Richard Armbruster;City Center;4.7
+SC20080403;South Pacific;2008-04-03;Kelli O'Hara;Vivian Beaumont Theatre;4.2
+GS19501124;Guys and Dolls;1950-11-24;Robert Alda;46th Street Theatre;4.0
+GS19550420;Guys and Dolls;1955-04-20;Tom Ahearne;City Center;4.4
+GS19650428;Guys and Dolls;1965-04-28;Anita Gillette;City Center;4.9
+GS19760721;Guys and Dolls;1976-07-21;Norma Donaldson;Broadway Theatre;4.0
+GS19920414;Guys and Dolls;1992-04-14;Josie de Guzman;Martin Beck Theatre;4.5
+GS20090301;Guys and Dolls;2009-03-01;Craig Bierko;Nederlander Theatre;4.6
+GS20090731;Guys and Dolls;2009-07-31;Scott Bakula;The Hollywood Bowl;4.9
+DS19550505;Damn Yankees;1955-05-05;Rae Allen;4646th Street Theatre;4.1
+TI19510329;The King and I;1951-03-29;Gertrude Lawrence;St. James Theatre;4.6
+TI19770305;The King and I;1977-03-05;Yul Brynner;Uris Theatre;4.9
+TI19850107;The King and I;1985-01-07;Yul Brynner;Broadway Theatre;4.7
+TI19960411;The King and I;1996-04-11;Donna Murphy;Neil Simon Theatre;4.9
+WN19530225;Wonderful Town;1953-02-25;Rosiland Russell;Winter Garden Theatre;4.3
+WN20031123;Wonderful Town;2003-11-23;Donna Murphy;Al Hirschfeld Theatre;4.3
+TE19540313;The Pajama Game;1954-03-13;John Raitt;St. James Theatre;4.3
+DS19940303;Damn Yankees;1994-03-03;Victor Garber;Marquis Theatre;4.3
+MY19560315;My Fair Lady;1956-03-15;Rex Harrison;Mark Hellinger Theatre;4.5
+MY19760325;My Fair Lady;1976-03-25;Christine Andreas;St. James Theatre , Lunt-Fontanne Theatre;4.9
+MY19810818;My Fair Lady;1981-08-18;Rex Harrison;Uris Theatre;4.4
+MY19931209;My Fair Lady;1993-12-09;Richard Chamberlain;Virginia Theatre;4.4
+MY20090520;My Fair Lady;2009-05-20;秦歌;;4.5
+MY20180315;My Fair Lady;2018-03-15;Lauren Ambrose;Lincoln Center Theater Beaumont Theater;4.4
+TN19571219;The Music Man;1957-12-19;Robert Preston;Majestic Theatre;5.0
+TN19800605;The Music Man;1980-06-05;Dick Van Dyke;City Center;4.2
+TC19591106;The Sound of Music;1959-11-06;Mary Martin;Lunt-Fontanne Theatre;4.2
+TC19610518;The Sound of Music;1961-05-18;Jean Bayless;Palace Theatre;4.9
+BE20091015;Bye Bye Birdie;2009-10-15;Gina Gershon;Henry Miller's Theatre;4.9
+TC19980312;The Sound of Music;1998-03-12;ebecca Luker;Martin Beck Theatre;5.0
+HG19611014;How to Succeed in Business Without Really Trying;1961-10-14;Robert Morse;46th Street Theatre;4.2
+HG19950323;How to Succeed in Business Without Really Trying;1995-03-23;Matthew Broderick;Richard Rodgers Theatre;4.1
+TC20180809;The Sound of Music;2018-08-09;党韫葳;;4.5
+BE19600414;Bye Bye Birdie;1960-04-14;Chita Rivera;Martin Beck Theatre;4.3
+HG20150109;How to Succeed in Business Without Really Trying;2015-01-09;赵之文;;4.0
+HG19960621;How to Succeed in Business Without Really Trying;1996-06-21;真矢みき; ;4.9
+HY19751106;Hello Dolly;1975-11-06;Pearl Bailey;Minskoff Theatre;4.7
+HY19780305;Hello Dolly;1978-03-05;Carol Channing;Lunt-Fontanne Theatre;4.3
+CT19680228;Cabaret;1968-02-28;Barry Dennen;Palace Theatre;4.8
+HY19951019;Hello Dolly;1995-10-19;Carol Channing;Lunt-Fontanne Theatre;4.7
+HY20100423;Hello Dolly;2010-04-23;白冰冰;;4.8
+CT20140321;Cabaret;2014-03-21;Alan Cumming;Studio 54;4.1
+HY20170420;Hello Dolly;2017-04-20;Bette Midler;Shubert Theatre;4.5
+FF19640922;Fiddler on the Roof;1964-09-22;Zero Mostel;Imperial Theatre;4.8
+FF19761228;Fiddler on the Roof;1976-12-28;Zero Mostel;Winter Garden Theatre;4.8
+FF19810709;Fiddler on the Roof;1981-07-09;Maria Karnilova;New York State Theatre;4.3
+FF19901118;Fiddler on the Roof;1990-11-18;Topol;George Gershwin Theatre;4.9
+FF20040226;Fiddler on the Roof;2004-02-26;Randy Graff;Minskoff Theatre;4.1
+MA20120530;Man of La Mancha;2012-05-30;Joseph Graves 约瑟夫·格雷夫斯;;4.4
+MA20021205;Man of La Mancha;2002-12-05;Mary Elizabeth Mastrantonio;Martin Beck Theatre;4.3
+MA19920424;Man of La Mancha;1992-04-24;Sheena Easton;Marquis Theatre;4.2
+MA19770915;Man of La Mancha;1977-09-15;Richard Kiley;Palace Theatre;4.3
+MA19720622;Man of La Mancha;1972-06-22;Joan Diener;Vivian Beaumont Theatre;4.3
+MA19651122;Man of La Mancha;1965-11-22;Joan Diener;ANTA Washington Square Theatre;4.7
+CT19661120;Cabaret;1966-11-20;Bert Convy;Broadhurst Theatre;4.3
+CT19871022;Cabaret;1987-10-22;Joel Grey;Imperial Theatre , Minskoff Theatre;4.7
+CT20170215;Cabaret;2017-02-15;Hilde Louise Asbjørnsen;Oslo Nye Teater;5.0
+CY19700426;Company;1970-04-26;Dean Jones;Alvin Theatre;4.4
+CY19930411;Company;1993-04-11;Barbara Barrie;Vivian Beaumont Theatre;4.5
+AE19780503;Annie;1978-05-03;Andrea McArdle;Victoria Palace Theatre;4.9
+CY19951005;Company;1995-10-05;Danny Burstein;Criterion Center Stage Right;4.1
+CY20170813;Company;2017-08-13;Aaron Tveit;Barrington Stage;4.5
+AC19730225;A Little Night Music;1973-02-25;Benjamin Rayson;（Shubert Theater）;4.5
+AC19901107;A Little Night Music;1990-11-07;Sally Ann Howes;Lincoln Centre;4.1
+AC20091213;A Little Night Music;2009-12-13;Alexander Hanson;Walter Kerr Theatre;4.8
+AC19950926;A Little Night Music;1995-09-26;Judi Dench;Olivier Theatre;4.2
+TZ19750105;The Wiz;1975-01-05;Tiger Haynes;Majestic Theatre , Broadway Theatre;4.7
+TZ19840324;The Wiz;1984-03-24;Stephanie Mills;Lunt-Fontanne Theatre;4.9
+AE19750725;A Chorus Line;1975-07-25;Scott Allen;Shubert Theatre;4.4
+AE20061005;A Chorus Line;2006-10-05;Ken Alan;Gerald Schoenfeld Theatre;4.9
+AE20190117;A Chorus Line;2019-01-17;Aaron Patrick Craven;·;4.9
+AE19770421;Annie;1977-04-21;Andrea McArdle;（Alvin Theatre）;5.0
+AE20170605;Annie;2017-06-05;Miranda Hart;Piccadilly Theatre;4.3
+AN19780509;Aint Misbehavin;1978-05-09;Nell Carter;Longacre Theatre , Plymouth Theatre , Belasco Theatre;4.7
+AN19780208;Aint Misbehavin;1978-02-08;Irene Cara;;4.1
+ST19790301;Sweeney Todd The Demon Barber of Fleet Street;1979-03-01;Victor Garber; URis Theatre （Gershwin Theatre）;4.0
+ST19890914;Sweeney Todd The Demon Barber of Fleet Street;1989-09-14;Beth Fowler;Circle in the Square;4.7
+ST20051103;Sweeney Todd The Demon Barber of Fleet Street;2005-11-03;Michael Cerveris;Eugene O'Neill Theatre;4.1
+ST20110515;Sweeney Todd The Demon Barber of Fleet Street;2011-05-15;大竹しのぶ;;4.3
+ST20011031;Sweeney Todd The Demon Barber of Fleet Street;2001-10-31;George Hearn;;4.7
+ST20140308;Sweeney Todd The Demon Barber of Fleet Street;2014-03-08;Bryn Terfel;Avery Fisher Hall;4.7
+ST20170214;Sweeney Todd The Demon Barber of Fleet Street;2017-02-14;Jeremy Secomb;;4.7
+ST20190202;Sweeney Todd The Demon Barber of Fleet Street;2019-02-02;Steven Page;Lyric Theatre;4.4
+EA19790925;Evita;1979-09-25;Patti LuPone;;4.4
+EA19801223;Evita;1980-12-23;Paloma San Basilio;;4.3
+NE19820509;Nine;1982-05-09;Raul Julia;46th Street Theatre;5.0
+NE19920607;Nine;1992-06-07;Jonathan Pryce;;4.1
+NE19961212;Nine;1996-12-12;Larry Lamb;Donmar Warehouse;4.5
+NE20030410;Nine;2003-04-10;Antonio Banderas;Eugene O'Neil Theatre;4.4
+CS19821007;Cats;1982-10-07;Kenneth Ard;Winter Garden Theatre;4.4
+CS20110401;Cats;2011-04-01;John Ballachey;Mendocino College Center Theatre;4.5
+CS20130809;Cats;2013-08-09;Ma-Anne Dionisio;Panasonic Theatre;4.7
+LS19830821;La Cage Aux Folles;1983-08-21;Gene Barry;Palace Theatre;4.0
+LS20041009;La Cage Aux Folles;2004-10-09;Gary Beach;Marquis Theatre;4.9
+LS20100418;La Cage Aux Folles;2010-04-18;Kelsey Grammer;Longacre Theatre;4.1
+BR19850425;Big River;1985-04-25;Daniel Jenkins;Eugene O'Neill Theatre;4.4
+BR20030724;Big River;2003-07-24;Michael Arden;American Airlines Theatre;4.2
+TD19851202;The Mystery Of Edwin Drood;1985-12-02;Betty Buckley;Imperial Theatre;4.7
+TD20121129;The Mystery Of Edwin Drood;2012-11-29;Chita Rivera;Studio 54;4.1
+LS20061109;Les Misérables;2006-11-09;Gary Beach;Broadhurst Theatre;4.2
+LS20111003;Les Misérables;2011-10-03;Alfie Boe;The O2 Arena, London;4.8
+LS20090912;Les Misérables;2009-09-12;约翰·欧文-琼斯 John Owen Jones;;4.6
+LS20110606;Les Misérables;2011-06-06;吉原光夫;;4.9
+LS20140627;Les Misérables;2014-06-27;Nehal Joshi;Dee and Charles Wyly Theatre;4.6
+LS20170228;Les Misérables;2017-02-28;Xavier Mauconduit;;4.9
+LS20180808;Les Misérables;2018-08-08;Nick Cartell;SHN Orpheum Theatre, San Francisco;4.8
+TA19880126;The Phantom of the Opera;1988-01-26;迈克尔·克劳福德;（Majestic Theatre）;4.9
+TA20111020;The Phantom of the Opera;2011-10-20;芮笛;;4.6
+RT20071016;Rent;2007-10-16;Siobhán Donaghy;Duke of York's Theatre;4.8
+CS19891211;City of Angels;1989-12-11;Edelman;Virginia Theatre;4.4
+KN20100713;Kiss Of The Spider Woman;2010-07-13;Alexis Fishman;The Darlinghust Theatre;4.0
+PN19940509;Passion;1994-05-09;Donna Murphy;Plymouth Theatre;4.5
+SD20110706;Sunset Boulevard;2011-07-06;Ann Morrison;;4.9
+TE20020418;Thoroughly Modern Millie;2002-04-18;Sutton Foster;Marquis Theatre;4.7
+SD20120804;Sunset Boulevard;2012-08-04;David Girolmo;Maine State Music Theatre;4.0
+SD20170209;Sunset Boulevard;2017-02-09;Glenn Close;Palace Theatre;4.0
+RT19960429;Rent;1996-04-29;Taye Diggs;(Nederlander Theatre);4.1
+RT19980421;Rent;1998-04-21;Krysten Cummings;Shaftesbury Theatre;4.9
+TG19971113;The Lion King;1997-11-13;Gina Breedlove;New Amsterdam Theatre , Minskoff Theatre;4.3
+TG20160616;The Lion King;2016-06-16;Ntsepa Pitjeng;;4.5
+MT20050214;Monty Pythons Spamalot;2005-02-14;Tim Curry;Shubert Theatre;4.7
+HY20020815;Hairspray;2002-08-15;Marossa Jaret Winokur;Neil Simon Theatre;4.9
+HY20161207;Hairspray;2016-12-07;Dove Cameron;;4.8
+QQ20150408;QAvenue Q;2015-04-08;刘阳;;4.2
+QQ20131016;QAvenue Q;2013-10-16;刘阳;;4.7
+QQ20130823;QAvenue Q;2013-08-23;梁祖尧;;4.5
+QQ20160813;QAvenue Q;2016-08-13;钟舜傲;;4.5
+JS20160701;Jersey Boys;2016-07-01;中川晃教;シアタークリエ;4.4
+SG20120314;Spring Awakening;2012-03-14;Mat Vairo;The Arena Stage at the Theatre of Art in Hollywood;4.5
+SG20170513;Spring Awakening;2017-05-13;蓝天;;4.2
+IS20070218;In the Heights;2007-02-18;Andre Burns;;4.4
+IS20080309;In the Heights;2008-03-09;Andréa Burns;;4.8
+IS20160804;In the Heights;2016-08-04;Sam Mackay;London King's Cross Theatre;4.1
+IS20181024;In the Heights;2018-10-24;陈晞铨;;4.3
+BL20071113;Billy Elliot the Musical;2007-11-13;Rhys Kosakowski;Capitol Theatre;4.9
+BL20081113;Billy Elliot the Musical;2008-11-13;David Alvarez;Imperial Theatre;4.3
+TN20110324;The Book of Mormon;2011-03-24;Andrew Rannells;-(Eugene O'Neill Theatre）;4.3
+TN20140916;The Book of Mormon;2014-09-16;Tyler Jones;Princess of Wales Theatre;4.2
+OE20120318;Once;2012-03-18;Steve Kazee;Bernard B. Jacobs Theatre;4.7
+OE20160506;Once;2016-05-06;温子帆;;4.1
+KS20130404;Kinky Boots;2013-04-04;Stark Sands;Al Hirschfeld Theatre;4.1
+KS20150821;Kinky Boots;2015-08-21;Killian Donnelly;the Adelphi Theatre;4.7
+KS20180830;Kinky Boots;2018-08-30;Jos N.Banks;;4.8
+KS20190405;Kinky Boots;2019-04-05;三浦春马;Theatre Orb;4.7

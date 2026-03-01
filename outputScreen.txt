@@ -1,0 +1,1287 @@
+***************Muscial Menu*****************************
+M - Print Unsorted list
+P - Print the list by the ID of musical (inorder)
+G - Print Good Hash Table and Statics
+B - Print Bad Hash Table and Statics
+T - Print the list by musical name
+S - Search by the primary key (ID of the musical)
+N - Search by the secondary key (musical name)
+I - Insert a new musical
+D - Delete the musicial
+H - Help: Show the meanu again
+U - Undo Delete
+R - Delete Root
+O - Save to outfile
+Z - Print Indent Tree
+E - Exit.
+**********************************************************
+
+
+Enter an option: M
+Print unsorted list;
+~~~Display Hash Table~~~~
+Bucket  Item    ID
+======  ====  ===========
+0      1    KE19991118
+1      2    MA19770915 -> NE20030410
+2      1    HY19951019
+3      0
+4      0
+5      1    GS19650428
+6      1    LS20111003
+7      2    CT19680228 -> PN19940509
+8      0
+9      1    ST20011031
+10      1    CS20110401
+11      0
+12      0
+13      0
+14      0
+15      0
+16      0
+17      0
+18      1    AC19950926
+19      4    MY19810818 -> MA20120530 -> AN19780509 -> EA19790925
+20      0
+21      1    MA20021205
+22      0
+23      0
+24      0
+25      1    ST19890914
+26      0
+27      0
+28      0
+29      0
+30      2    WN20031123 -> ST20051103
+31      2    AE20061005 -> SG20120314
+32      1    RT19960429
+33      0
+34      0
+35      1    CT20140321
+36      0
+37      0
+38      0
+39      1    GS20090301
+40      1    BL20071113
+41      1    TN20110324
+42      0
+43      1    SC20080403
+44      0
+45      2    HY20100423 -> BL20081113
+46      1    ST20190202
+47      2    KN20100713 -> KS20130404
+48      2    AC20091213 -> MT20050214
+49      1    QQ20131016
+50      0
+51      0
+52      0
+53      1    HY20170420
+54      1    BE20091015
+55      2    FF20040226 -> SD20120804
+56      2    HG19611014 -> JS20160701
+57      0
+58      0
+59      0
+60      0
+61      2    SD20110706 -> SG20170513
+62      2    ST20110515 -> ST20170214
+63      0
+64      0
+65      1    OE20120318
+66      3    MY20090520 -> EA19801223 -> IS20181024
+67      1    MA19651122
+68      2    RT20071016 -> TE20020418
+69      3    HG20150109 -> TD19851202 -> LS20110606
+70      0
+71      4    TE19540313 -> BE19600414 -> CT20170215 -> LS20041009
+72      0
+73      3    CT19661120 -> TD20121129 -> OE20160506
+74      2    GS19501124 -> KS20150821
+75      1    KE19481230
+76      2    AE20170605 -> LS20100418
+77      1    AE20190117
+78      1    GS19550420
+79      1    BR20030724
+80      1    QQ20130823
+81      0
+82      1    ST20140308
+83      1    SD20170209
+84      0
+85      2    MA19720622 -> AC19901107
+86      1    KS20190405
+87      3    NE19961212 -> HY20161207 -> QQ20160813
+88      3    MY20180315 -> LS20061109 -> KS20180830
+89      2    SC19550504 -> HY20020815
+90      3    TI19960411 -> TG20160616 -> IS20160804
+91      5    GS20090731 -> CY19930411 -> AC19730225 -> AE19770421 -> QQ20150408
+92      0
+93      3    DS19940303 -> ST19790301 -> IS20070218
+94      1    WN19530225
+95      0
+96      2    TC19980312 -> TG19971113
+97      2    MA19920424 -> CT19871022
+98      1    LS20090912
+99      0
+100      2    CY20170813 -> CS19821007
+101      1    TZ19750105
+102      1    HG19950323
+103      2    TN19800605 -> CS19891211
+104      0
+105      4    TC19591106 -> FF19901118 -> AE19780503 -> LS20170228
+106      2    TI19850107 -> IS20080309
+107      2    GS19920414 -> CY19951005
+108      2    TI19770305 -> TN20140916
+109      1    LS20140627
+110      1    HG19960621
+111      0
+112      0
+113      0
+114      1    DS19550505
+115      1    HY19751106
+116      0
+117      3    TC19610518 -> FF19640922 -> LS19830821
+118      0
+119      2    MY19560315 -> RT19980421
+120      2    CS20130809 -> TA19880126
+121      3    GS19760721 -> CY19700426 -> TZ19840324
+122      1    TI19510329
+123      0
+124      0
+125      1    SC19490407
+126      3    KE19520708 -> NE19920607 -> TA20111020
+127      0
+128      0
+129      2    TC20180809 -> HY19780305
+130      0
+131      0
+132      0
+133      1    NE19820509
+134      1    BR19850425
+135      1    MY19760325
+136      1    LS20180808
+137      0
+138      2    AE19750725 -> AN19780208
+139      0
+140      0
+141      0
+142      1    FF19761228
+143      1    FF19810709
+144      0
+145      0
+146      0
+147      1    MY19931209
+148      1    TN19571219
+
+Enter an option: P
+Sorted by primary key:
+AC19730225                              A Little Night Music    1973-02-25     Benjamin Rayson（Shubert Theater） 4.5
+AC19901107                              A Little Night Music    1990-11-07     Sally Ann Howes   Lincoln Centre 4.1
+AC19950926                              A Little Night Music    1995-09-26          Judi Dench  Olivier Theatre 4.2
+AC20091213                              A Little Night Music    2009-12-13    Alexander HansonWalter Kerr Theatre 4.8
+AE19750725                                     A Chorus Line    1975-07-25         Scott Allen  Shubert Theatre 4.4
+AE19770421                                             Annie    1977-04-21      Andrea McArdle（Alvin Theatre）   5
+AE19780503                                             Annie    1978-05-03      Andrea McArdleVictoria Palace Theatre 4.9
+AE20061005                                     A Chorus Line    2006-10-05            Ken AlanGerald Schoenfeld Theatre 4.9
+AE20170605                                             Annie    2017-06-05        Miranda HartPiccadilly Theatre 4.3
+AE20190117                                     A Chorus Line    2019-01-17Aaron Patrick Craven               · 4.9
+AN19780208                                   Aint Misbehavin    1978-02-08          Irene Cara                  4.1
+AN19780509                                   Aint Misbehavin    1978-05-09         Nell CarterLongacre Theatre , Plymouth Theatre , Belasco Theatre 4.7
+BE19600414                                    Bye Bye Birdie    1960-04-14        Chita RiveraMartin Beck Theatre 4.3
+BE20091015                                    Bye Bye Birdie    2009-10-15        Gina GershonHenry Miller's Theatre 4.9
+BL20071113                          Billy Elliot the Musical    2007-11-13     Rhys Kosakowski  Capitol Theatre 4.9
+BL20081113                          Billy Elliot the Musical    2008-11-13       David Alvarez Imperial Theatre 4.3
+BR19850425                                         Big River    1985-04-25      Daniel JenkinsEugene O'Neill Theatre 4.4
+BR20030724                                         Big River    2003-07-24       Michael ArdenAmerican Airlines Theatre 4.2
+CS19821007                                              Cats    1982-10-07         Kenneth ArdWinter Garden Theatre 4.4
+CS19891211                                    City of Angels    1989-12-11             Edelman Virginia Theatre 4.4
+CS20110401                                              Cats    2011-04-01      John BallacheyMendocino College Center Theatre 4.5
+CS20130809                                              Cats    2013-08-09    Ma-Anne DionisioPanasonic Theatre 4.7
+CT19661120                                           Cabaret    1966-11-20          Bert ConvyBroadhurst Theatre 4.3
+CT19680228                                           Cabaret    1968-02-28        Barry Dennen   Palace Theatre 4.8
+CT19871022                                           Cabaret    1987-10-22           Joel GreyImperial Theatre , Minskoff Theatre 4.7
+CT20140321                                           Cabaret    2014-03-21        Alan Cumming        Studio 54 4.1
+CT20170215                                           Cabaret    2017-02-15Hilde Louise Asbjørnsen  Oslo Nye Teater   5
+CY19700426                                           Company    1970-04-26          Dean Jones    Alvin Theatre 4.4
+CY19930411                                           Company    1993-04-11      Barbara BarrieVivian Beaumont Theatre 4.5
+CY19951005                                           Company    1995-10-05      Danny BursteinCriterion Center Stage Right 4.1
+CY20170813                                           Company    2017-08-13         Aaron Tveit Barrington Stage 4.5
+DS19550505                                      Damn Yankees    1955-05-05           Rae Allen4646th Street Theatre 4.1
+DS19940303                                      Damn Yankees    1994-03-03       Victor Garber  Marquis Theatre 4.3
+EA19790925                                             Evita    1979-09-25        Patti LuPone                  4.4
+EA19801223                                             Evita    1980-12-23  Paloma San Basilio                  4.3
+FF19640922                               Fiddler on the Roof    1964-09-22         Zero Mostel Imperial Theatre 4.8
+FF19761228                               Fiddler on the Roof    1976-12-28         Zero MostelWinter Garden Theatre 4.8
+FF19810709                               Fiddler on the Roof    1981-07-09     Maria KarnilovaNew York State Theatre 4.3
+FF19901118                               Fiddler on the Roof    1990-11-18               TopolGeorge Gershwin Theatre 4.9
+FF20040226                               Fiddler on the Roof    2004-02-26         Randy Graff Minskoff Theatre 4.1
+GS19501124                                    Guys and Dolls    1950-11-24         Robert Alda46th Street Theatre   4
+GS19550420                                    Guys and Dolls    1955-04-20         Tom Ahearne      City Center 4.4
+GS19650428                                    Guys and Dolls    1965-04-28      Anita Gillette      City Center 4.9
+GS19760721                                    Guys and Dolls    1976-07-21     Norma Donaldson Broadway Theatre   4
+GS19920414                                    Guys and Dolls    1992-04-14     Josie de GuzmanMartin Beck Theatre 4.5
+GS20090301                                    Guys and Dolls    2009-03-01        Craig BierkoNederlander Theatre 4.6
+GS20090731                                    Guys and Dolls    2009-07-31        Scott BakulaThe Hollywood Bowl 4.9
+HG19611014  How to Succeed in Business Without Really Trying    1961-10-14        Robert Morse46th Street Theatre 4.2
+HG19950323  How to Succeed in Business Without Really Trying    1995-03-23   Matthew BroderickRichard Rodgers Theatre 4.1
+HG19960621  How to Succeed in Business Without Really Trying    1996-06-21        真矢みき                  4.9
+HG20150109  How to Succeed in Business Without Really Trying    2015-01-09           赵之文                    4
+HY19751106                                       Hello Dolly    1975-11-06        Pearl Bailey Minskoff Theatre 4.7
+HY19780305                                       Hello Dolly    1978-03-05      Carol ChanningLunt-Fontanne Theatre 4.3
+HY19951019                                       Hello Dolly    1995-10-19      Carol ChanningLunt-Fontanne Theatre 4.7
+HY20020815                                         Hairspray    2002-08-15Marossa Jaret WinokurNeil Simon Theatre 4.9
+HY20100423                                       Hello Dolly    2010-04-23           白冰冰                  4.8
+HY20161207                                         Hairspray    2016-12-07        Dove Cameron                  4.8
+HY20170420                                       Hello Dolly    2017-04-20        Bette Midler  Shubert Theatre 4.5
+IS20070218                                    In the Heights    2007-02-18         Andre Burns                  4.4
+IS20080309                                    In the Heights    2008-03-09       Andréa Burns                  4.8
+IS20160804                                    In the Heights    2016-08-04          Sam MackayLondon King's Cross Theatre 4.1
+IS20181024                                    In the Heights    2018-10-24           陈晞铨                  4.3
+JS20160701                                       Jersey Boys    2016-07-01        中川晃教シアタークリエ 4.4
+KE19481230                                      Kiss Me Kate    1948-12-30        Alfred DrakeNew Century Theatre 4.1
+KE19520708                                      Kiss Me Kate    1952-07-08        Holly Harris Broadway Theatre 4.2
+KE19991118                                      Kiss Me Kate    1999-11-18        Marin MazzieMartin Beck Theatre 4.7
+KN20100713                          Kiss Of The Spider Woman    2010-07-13      Alexis FishmanThe Darlinghust Theatre   4
+KS20130404                                       Kinky Boots    2013-04-04         Stark SandsAl Hirschfeld Theatre 4.1
+KS20150821                                       Kinky Boots    2015-08-21    Killian Donnellythe Adelphi Theatre 4.7
+KS20180830                                       Kinky Boots    2018-08-30         Jos N.Banks                  4.8
+KS20190405                                       Kinky Boots    2019-04-05        三浦春马      Theatre Orb 4.7
+LS19830821                                La Cage Aux Folles    1983-08-21          Gene Barry   Palace Theatre   4
+LS20041009                                La Cage Aux Folles    2004-10-09          Gary Beach  Marquis Theatre 4.9
+LS20061109                                   Les Misérables    2006-11-09          Gary BeachBroadhurst Theatre 4.2
+LS20090912                                   Les Misérables    2009-09-12约翰·欧文-琼斯 John Owen Jones                  4.6
+LS20100418                                La Cage Aux Folles    2010-04-18      Kelsey Grammer Longacre Theatre 4.1
+LS20110606                                   Les Misérables    2011-06-06        吉原光夫                  4.9
+LS20111003                                   Les Misérables    2011-10-03           Alfie BoeThe O2 Arena, London 4.8
+LS20140627                                   Les Misérables    2014-06-27         Nehal JoshiDee and Charles Wyly Theatre 4.6
+LS20170228                                   Les Misérables    2017-02-28   Xavier Mauconduit                  4.9
+LS20180808                                   Les Misérables    2018-08-08        Nick CartellSHN Orpheum Theatre, San Francisco 4.8
+MA19651122                                  Man of La Mancha    1965-11-22         Joan DienerANTA Washington Square Theatre 4.7
+MA19720622                                  Man of La Mancha    1972-06-22         Joan DienerVivian Beaumont Theatre 4.3
+MA19770915                                  Man of La Mancha    1977-09-15       Richard Kiley   Palace Theatre 4.3
+MA19920424                                  Man of La Mancha    1992-04-24       Sheena Easton  Marquis Theatre 4.2
+MA20021205                                  Man of La Mancha    2002-12-05Mary Elizabeth MastrantonioMartin Beck Theatre 4.3
+MA20120530                                  Man of La Mancha    2012-05-30Joseph Graves 约瑟夫·格雷夫斯                  4.4
+MT20050214                            Monty Pythons Spamalot    2005-02-14           Tim Curry  Shubert Theatre 4.7
+MY19560315                                      My Fair Lady    1956-03-15        Rex HarrisonMark Hellinger Theatre 4.5
+MY19760325                                      My Fair Lady    1976-03-25   Christine AndreasSt. James Theatre , Lunt-Fontanne Theatre 4.9
+MY19810818                                      My Fair Lady    1981-08-18        Rex Harrison     Uris Theatre 4.4
+MY19931209                                      My Fair Lady    1993-12-09 Richard Chamberlain Virginia Theatre 4.4
+MY20090520                                      My Fair Lady    2009-05-20              秦歌                  4.5
+MY20180315                                      My Fair Lady    2018-03-15      Lauren AmbroseLincoln Center Theater Beaumont Theater 4.4
+NE19820509                                              Nine    1982-05-09          Raul Julia46th Street Theatre   5
+NE19920607                                              Nine    1992-06-07      Jonathan Pryce                  4.1
+NE19961212                                              Nine    1996-12-12          Larry Lamb Donmar Warehouse 4.5
+NE20030410                                              Nine    2003-04-10    Antonio BanderasEugene O'Neil Theatre 4.4
+OE20120318                                              Once    2012-03-18         Steve KazeeBernard B. Jacobs Theatre 4.7
+OE20160506                                              Once    2016-05-06           温子帆                  4.1
+PN19940509                                           Passion    1994-05-09        Donna Murphy Plymouth Theatre 4.5
+QQ20130823                                         QAvenue Q    2013-08-23           梁祖尧                  4.5
+QQ20131016                                         QAvenue Q    2013-10-16              刘阳                  4.7
+QQ20150408                                         QAvenue Q    2015-04-08              刘阳                  4.2
+QQ20160813                                         QAvenue Q    2016-08-13           钟舜傲                  4.5
+RT19960429                                              Rent    1996-04-29          Taye Diggs(Nederlander Theatre) 4.1
+RT19980421                                              Rent    1998-04-21    Krysten CummingsShaftesbury Theatre 4.9
+RT20071016                                              Rent    2007-10-16    Siobhán DonaghyDuke of York's Theatre 4.8
+SC19490407                                     South Pacific    1949-04-07         Mary MartinMajestic Theatre（19536Broadway Theatre） 4.3
+SC19550504                                     South Pacific    1955-05-04  Richard Armbruster      City Center 4.7
+SC20080403                                     South Pacific    2008-04-03        Kelli O'HaraVivian Beaumont Theatre 4.2
+SD20110706                                  Sunset Boulevard    2011-07-06        Ann Morrison                  4.9
+SD20120804                                  Sunset Boulevard    2012-08-04       David GirolmoMaine State Music Theatre   4
+SD20170209                                  Sunset Boulevard    2017-02-09         Glenn Close   Palace Theatre   4
+SG20120314                                  Spring Awakening    2012-03-14           Mat VairoThe Arena Stage at the Theatre of Art in Hollywood 4.5
+SG20170513                                  Spring Awakening    2017-05-13              蓝天                  4.2
+ST19790301     Sweeney Todd The Demon Barber of Fleet Street    1979-03-01       Victor Garber URis Theatre （Gershwin Theatre）   4
+ST19890914     Sweeney Todd The Demon Barber of Fleet Street    1989-09-14         Beth FowlerCircle in the Square 4.7
+ST20011031     Sweeney Todd The Demon Barber of Fleet Street    2001-10-31        George Hearn                  4.7
+ST20051103     Sweeney Todd The Demon Barber of Fleet Street    2005-11-03    Michael CerverisEugene O'Neill Theatre 4.1
+ST20110515     Sweeney Todd The Demon Barber of Fleet Street    2011-05-15     大竹しのぶ                  4.3
+ST20140308     Sweeney Todd The Demon Barber of Fleet Street    2014-03-08         Bryn TerfelAvery Fisher Hall 4.7
+ST20170214     Sweeney Todd The Demon Barber of Fleet Street    2017-02-14       Jeremy Secomb                  4.7
+ST20190202     Sweeney Todd The Demon Barber of Fleet Street    2019-02-02         Steven Page    Lyric Theatre 4.4
+TA19880126                          The Phantom of the Opera    1988-01-26迈克尔·克劳福德（Majestic Theatre） 4.9
+TA20111020                          The Phantom of the Opera    2011-10-20              芮笛                  4.6
+TC19591106                                The Sound of Music    1959-11-06         Mary MartinLunt-Fontanne Theatre 4.2
+TC19610518                                The Sound of Music    1961-05-18        Jean Bayless   Palace Theatre 4.9
+TC19980312                                The Sound of Music    1998-03-12        ebecca LukerMartin Beck Theatre   5
+TC20180809                                The Sound of Music    2018-08-09           党韫葳                  4.5
+TD19851202                        The Mystery Of Edwin Drood    1985-12-02       Betty Buckley Imperial Theatre 4.7
+TD20121129                        The Mystery Of Edwin Drood    2012-11-29        Chita Rivera        Studio 54 4.1
+TE19540313                                   The Pajama Game    1954-03-13          John RaittSt. James Theatre 4.3
+TE20020418                          Thoroughly Modern Millie    2002-04-18       Sutton Foster  Marquis Theatre 4.7
+TG19971113                                     The Lion King    1997-11-13      Gina BreedloveNew Amsterdam Theatre , Minskoff Theatre 4.3
+TG20160616                                     The Lion King    2016-06-16      Ntsepa Pitjeng                  4.5
+TI19510329                                    The King and I    1951-03-29   Gertrude LawrenceSt. James Theatre 4.6
+TI19770305                                    The King and I    1977-03-05         Yul Brynner     Uris Theatre 4.9
+TI19850107                                    The King and I    1985-01-07         Yul Brynner Broadway Theatre 4.7
+TI19960411                                    The King and I    1996-04-11        Donna MurphyNeil Simon Theatre 4.9
+TN19571219                                     The Music Man    1957-12-19      Robert Preston Majestic Theatre   5
+TN19800605                                     The Music Man    1980-06-05       Dick Van Dyke      City Center 4.2
+TN20110324                                The Book of Mormon    2011-03-24     Andrew Rannells-(Eugene O'Neill Theatre） 4.3
+TN20140916                                The Book of Mormon    2014-09-16         Tyler JonesPrincess of Wales Theatre 4.2
+TZ19750105                                           The Wiz    1975-01-05        Tiger HaynesMajestic Theatre , Broadway Theatre 4.7
+TZ19840324                                           The Wiz    1984-03-24     Stephanie MillsLunt-Fontanne Theatre 4.9
+WN19530225                                    Wonderful Town    1953-02-25    Rosiland RussellWinter Garden Theatre 4.3
+WN20031123                                    Wonderful Town    2003-11-23        Donna MurphyAl Hirschfeld Theatre 4.3
+
+Enter an option: T
+
+Sorted by secondary key:
+AE19750725                                     A Chorus Line    1975-07-25         Scott Allen  Shubert Theatre 4.4
+AE20061005                                     A Chorus Line    2006-10-05            Ken AlanGerald Schoenfeld Theatre 4.9
+AE20190117                                     A Chorus Line    2019-01-17Aaron Patrick Craven               · 4.9
+AC19730225                              A Little Night Music    1973-02-25     Benjamin Rayson（Shubert Theater） 4.5
+AC19901107                              A Little Night Music    1990-11-07     Sally Ann Howes   Lincoln Centre 4.1
+AC20091213                              A Little Night Music    2009-12-13    Alexander HansonWalter Kerr Theatre 4.8
+AC19950926                              A Little Night Music    1995-09-26          Judi Dench  Olivier Theatre 4.2
+AN19780509                                   Aint Misbehavin    1978-05-09         Nell CarterLongacre Theatre , Plymouth Theatre , Belasco Theatre 4.7
+AN19780208                                   Aint Misbehavin    1978-02-08          Irene Cara                  4.1
+AE19780503                                             Annie    1978-05-03      Andrea McArdleVictoria Palace Theatre 4.9
+AE19770421                                             Annie    1977-04-21      Andrea McArdle（Alvin Theatre）   5
+AE20170605                                             Annie    2017-06-05        Miranda HartPiccadilly Theatre 4.3
+BR19850425                                         Big River    1985-04-25      Daniel JenkinsEugene O'Neill Theatre 4.4
+BR20030724                                         Big River    2003-07-24       Michael ArdenAmerican Airlines Theatre 4.2
+BL20071113                          Billy Elliot the Musical    2007-11-13     Rhys Kosakowski  Capitol Theatre 4.9
+BL20081113                          Billy Elliot the Musical    2008-11-13       David Alvarez Imperial Theatre 4.3
+BE20091015                                    Bye Bye Birdie    2009-10-15        Gina GershonHenry Miller's Theatre 4.9
+BE19600414                                    Bye Bye Birdie    1960-04-14        Chita RiveraMartin Beck Theatre 4.3
+CT19680228                                           Cabaret    1968-02-28        Barry Dennen   Palace Theatre 4.8
+CT20140321                                           Cabaret    2014-03-21        Alan Cumming        Studio 54 4.1
+CT19661120                                           Cabaret    1966-11-20          Bert ConvyBroadhurst Theatre 4.3
+CT19871022                                           Cabaret    1987-10-22           Joel GreyImperial Theatre , Minskoff Theatre 4.7
+CT20170215                                           Cabaret    2017-02-15Hilde Louise Asbjørnsen  Oslo Nye Teater   5
+CS19821007                                              Cats    1982-10-07         Kenneth ArdWinter Garden Theatre 4.4
+CS20110401                                              Cats    2011-04-01      John BallacheyMendocino College Center Theatre 4.5
+CS20130809                                              Cats    2013-08-09    Ma-Anne DionisioPanasonic Theatre 4.7
+CS19891211                                    City of Angels    1989-12-11             Edelman Virginia Theatre 4.4
+CY19700426                                           Company    1970-04-26          Dean Jones    Alvin Theatre 4.4
+CY19930411                                           Company    1993-04-11      Barbara BarrieVivian Beaumont Theatre 4.5
+CY19951005                                           Company    1995-10-05      Danny BursteinCriterion Center Stage Right 4.1
+CY20170813                                           Company    2017-08-13         Aaron Tveit Barrington Stage 4.5
+DS19550505                                      Damn Yankees    1955-05-05           Rae Allen4646th Street Theatre 4.1
+DS19940303                                      Damn Yankees    1994-03-03       Victor Garber  Marquis Theatre 4.3
+EA19790925                                             Evita    1979-09-25        Patti LuPone                  4.4
+EA19801223                                             Evita    1980-12-23  Paloma San Basilio                  4.3
+FF19640922                               Fiddler on the Roof    1964-09-22         Zero Mostel Imperial Theatre 4.8
+FF19761228                               Fiddler on the Roof    1976-12-28         Zero MostelWinter Garden Theatre 4.8
+FF19810709                               Fiddler on the Roof    1981-07-09     Maria KarnilovaNew York State Theatre 4.3
+FF19901118                               Fiddler on the Roof    1990-11-18               TopolGeorge Gershwin Theatre 4.9
+FF20040226                               Fiddler on the Roof    2004-02-26         Randy Graff Minskoff Theatre 4.1
+GS19501124                                    Guys and Dolls    1950-11-24         Robert Alda46th Street Theatre   4
+GS19550420                                    Guys and Dolls    1955-04-20         Tom Ahearne      City Center 4.4
+GS19650428                                    Guys and Dolls    1965-04-28      Anita Gillette      City Center 4.9
+GS19760721                                    Guys and Dolls    1976-07-21     Norma Donaldson Broadway Theatre   4
+GS19920414                                    Guys and Dolls    1992-04-14     Josie de GuzmanMartin Beck Theatre 4.5
+GS20090301                                    Guys and Dolls    2009-03-01        Craig BierkoNederlander Theatre 4.6
+GS20090731                                    Guys and Dolls    2009-07-31        Scott BakulaThe Hollywood Bowl 4.9
+HY20020815                                         Hairspray    2002-08-15Marossa Jaret WinokurNeil Simon Theatre 4.9
+HY20161207                                         Hairspray    2016-12-07        Dove Cameron                  4.8
+HY19751106                                       Hello Dolly    1975-11-06        Pearl Bailey Minskoff Theatre 4.7
+HY19780305                                       Hello Dolly    1978-03-05      Carol ChanningLunt-Fontanne Theatre 4.3
+HY19951019                                       Hello Dolly    1995-10-19      Carol ChanningLunt-Fontanne Theatre 4.7
+HY20100423                                       Hello Dolly    2010-04-23           白冰冰                  4.8
+HY20170420                                       Hello Dolly    2017-04-20        Bette Midler  Shubert Theatre 4.5
+HG19611014  How to Succeed in Business Without Really Trying    1961-10-14        Robert Morse46th Street Theatre 4.2
+HG19950323  How to Succeed in Business Without Really Trying    1995-03-23   Matthew BroderickRichard Rodgers Theatre 4.1
+HG20150109  How to Succeed in Business Without Really Trying    2015-01-09           赵之文                    4
+HG19960621  How to Succeed in Business Without Really Trying    1996-06-21        真矢みき                  4.9
+IS20070218                                    In the Heights    2007-02-18         Andre Burns                  4.4
+IS20080309                                    In the Heights    2008-03-09       Andréa Burns                  4.8
+IS20160804                                    In the Heights    2016-08-04          Sam MackayLondon King's Cross Theatre 4.1
+IS20181024                                    In the Heights    2018-10-24           陈晞铨                  4.3
+JS20160701                                       Jersey Boys    2016-07-01        中川晃教シアタークリエ 4.4
+KS20130404                                       Kinky Boots    2013-04-04         Stark SandsAl Hirschfeld Theatre 4.1
+KS20150821                                       Kinky Boots    2015-08-21    Killian Donnellythe Adelphi Theatre 4.7
+KS20180830                                       Kinky Boots    2018-08-30         Jos N.Banks                  4.8
+KS20190405                                       Kinky Boots    2019-04-05        三浦春马      Theatre Orb 4.7
+KE19481230                                      Kiss Me Kate    1948-12-30        Alfred DrakeNew Century Theatre 4.1
+KE19520708                                      Kiss Me Kate    1952-07-08        Holly Harris Broadway Theatre 4.2
+KE19991118                                      Kiss Me Kate    1999-11-18        Marin MazzieMartin Beck Theatre 4.7
+KN20100713                          Kiss Of The Spider Woman    2010-07-13      Alexis FishmanThe Darlinghust Theatre   4
+LS19830821                                La Cage Aux Folles    1983-08-21          Gene Barry   Palace Theatre   4
+LS20041009                                La Cage Aux Folles    2004-10-09          Gary Beach  Marquis Theatre 4.9
+LS20100418                                La Cage Aux Folles    2010-04-18      Kelsey Grammer Longacre Theatre 4.1
+LS20061109                                   Les Misérables    2006-11-09          Gary BeachBroadhurst Theatre 4.2
+LS20111003                                   Les Misérables    2011-10-03           Alfie BoeThe O2 Arena, London 4.8
+LS20090912                                   Les Misérables    2009-09-12约翰·欧文-琼斯 John Owen Jones                  4.6
+LS20110606                                   Les Misérables    2011-06-06        吉原光夫                  4.9
+LS20140627                                   Les Misérables    2014-06-27         Nehal JoshiDee and Charles Wyly Theatre 4.6
+LS20170228                                   Les Misérables    2017-02-28   Xavier Mauconduit                  4.9
+LS20180808                                   Les Misérables    2018-08-08        Nick CartellSHN Orpheum Theatre, San Francisco 4.8
+MA20120530                                  Man of La Mancha    2012-05-30Joseph Graves 约瑟夫·格雷夫斯                  4.4
+MA20021205                                  Man of La Mancha    2002-12-05Mary Elizabeth MastrantonioMartin Beck Theatre 4.3
+MA19920424                                  Man of La Mancha    1992-04-24       Sheena Easton  Marquis Theatre 4.2
+MA19770915                                  Man of La Mancha    1977-09-15       Richard Kiley   Palace Theatre 4.3
+MA19720622                                  Man of La Mancha    1972-06-22         Joan DienerVivian Beaumont Theatre 4.3
+MA19651122                                  Man of La Mancha    1965-11-22         Joan DienerANTA Washington Square Theatre 4.7
+MT20050214                            Monty Pythons Spamalot    2005-02-14           Tim Curry  Shubert Theatre 4.7
+MY19560315                                      My Fair Lady    1956-03-15        Rex HarrisonMark Hellinger Theatre 4.5
+MY19760325                                      My Fair Lady    1976-03-25   Christine AndreasSt. James Theatre , Lunt-Fontanne Theatre 4.9
+MY19810818                                      My Fair Lady    1981-08-18        Rex Harrison     Uris Theatre 4.4
+MY19931209                                      My Fair Lady    1993-12-09 Richard Chamberlain Virginia Theatre 4.4
+MY20090520                                      My Fair Lady    2009-05-20              秦歌                  4.5
+MY20180315                                      My Fair Lady    2018-03-15      Lauren AmbroseLincoln Center Theater Beaumont Theater 4.4
+NE19820509                                              Nine    1982-05-09          Raul Julia46th Street Theatre   5
+NE19920607                                              Nine    1992-06-07      Jonathan Pryce                  4.1
+NE19961212                                              Nine    1996-12-12          Larry Lamb Donmar Warehouse 4.5
+NE20030410                                              Nine    2003-04-10    Antonio BanderasEugene O'Neil Theatre 4.4
+OE20120318                                              Once    2012-03-18         Steve KazeeBernard B. Jacobs Theatre 4.7
+OE20160506                                              Once    2016-05-06           温子帆                  4.1
+PN19940509                                           Passion    1994-05-09        Donna Murphy Plymouth Theatre 4.5
+QQ20150408                                         QAvenue Q    2015-04-08              刘阳                  4.2
+QQ20131016                                         QAvenue Q    2013-10-16              刘阳                  4.7
+QQ20130823                                         QAvenue Q    2013-08-23           梁祖尧                  4.5
+QQ20160813                                         QAvenue Q    2016-08-13           钟舜傲                  4.5
+RT20071016                                              Rent    2007-10-16    Siobhán DonaghyDuke of York's Theatre 4.8
+RT19960429                                              Rent    1996-04-29          Taye Diggs(Nederlander Theatre) 4.1
+RT19980421                                              Rent    1998-04-21    Krysten CummingsShaftesbury Theatre 4.9
+SC19490407                                     South Pacific    1949-04-07         Mary MartinMajestic Theatre（19536Broadway Theatre） 4.3
+SC19550504                                     South Pacific    1955-05-04  Richard Armbruster      City Center 4.7
+SC20080403                                     South Pacific    2008-04-03        Kelli O'HaraVivian Beaumont Theatre 4.2
+SG20120314                                  Spring Awakening    2012-03-14           Mat VairoThe Arena Stage at the Theatre of Art in Hollywood 4.5
+SG20170513                                  Spring Awakening    2017-05-13              蓝天                  4.2
+SD20110706                                  Sunset Boulevard    2011-07-06        Ann Morrison                  4.9
+SD20120804                                  Sunset Boulevard    2012-08-04       David GirolmoMaine State Music Theatre   4
+SD20170209                                  Sunset Boulevard    2017-02-09         Glenn Close   Palace Theatre   4
+ST19790301     Sweeney Todd The Demon Barber of Fleet Street    1979-03-01       Victor Garber URis Theatre （Gershwin Theatre）   4
+ST19890914     Sweeney Todd The Demon Barber of Fleet Street    1989-09-14         Beth FowlerCircle in the Square 4.7
+ST20051103     Sweeney Todd The Demon Barber of Fleet Street    2005-11-03    Michael CerverisEugene O'Neill Theatre 4.1
+ST20110515     Sweeney Todd The Demon Barber of Fleet Street    2011-05-15     大竹しのぶ                  4.3
+ST20011031     Sweeney Todd The Demon Barber of Fleet Street    2001-10-31        George Hearn                  4.7
+ST20140308     Sweeney Todd The Demon Barber of Fleet Street    2014-03-08         Bryn TerfelAvery Fisher Hall 4.7
+ST20170214     Sweeney Todd The Demon Barber of Fleet Street    2017-02-14       Jeremy Secomb                  4.7
+ST20190202     Sweeney Todd The Demon Barber of Fleet Street    2019-02-02         Steven Page    Lyric Theatre 4.4
+TN20110324                                The Book of Mormon    2011-03-24     Andrew Rannells-(Eugene O'Neill Theatre） 4.3
+TN20140916                                The Book of Mormon    2014-09-16         Tyler JonesPrincess of Wales Theatre 4.2
+TI19510329                                    The King and I    1951-03-29   Gertrude LawrenceSt. James Theatre 4.6
+TI19770305                                    The King and I    1977-03-05         Yul Brynner     Uris Theatre 4.9
+TI19850107                                    The King and I    1985-01-07         Yul Brynner Broadway Theatre 4.7
+TI19960411                                    The King and I    1996-04-11        Donna MurphyNeil Simon Theatre 4.9
+TG19971113                                     The Lion King    1997-11-13      Gina BreedloveNew Amsterdam Theatre , Minskoff Theatre 4.3
+TG20160616                                     The Lion King    2016-06-16      Ntsepa Pitjeng                  4.5
+TN19571219                                     The Music Man    1957-12-19      Robert Preston Majestic Theatre   5
+TN19800605                                     The Music Man    1980-06-05       Dick Van Dyke      City Center 4.2
+TD19851202                        The Mystery Of Edwin Drood    1985-12-02       Betty Buckley Imperial Theatre 4.7
+TD20121129                        The Mystery Of Edwin Drood    2012-11-29        Chita Rivera        Studio 54 4.1
+TE19540313                                   The Pajama Game    1954-03-13          John RaittSt. James Theatre 4.3
+TA19880126                          The Phantom of the Opera    1988-01-26迈克尔·克劳福德（Majestic Theatre） 4.9
+TA20111020                          The Phantom of the Opera    2011-10-20              芮笛                  4.6
+TC19591106                                The Sound of Music    1959-11-06         Mary MartinLunt-Fontanne Theatre 4.2
+TC19610518                                The Sound of Music    1961-05-18        Jean Bayless   Palace Theatre 4.9
+TC19980312                                The Sound of Music    1998-03-12        ebecca LukerMartin Beck Theatre   5
+TC20180809                                The Sound of Music    2018-08-09           党韫葳                  4.5
+TZ19750105                                           The Wiz    1975-01-05        Tiger HaynesMajestic Theatre , Broadway Theatre 4.7
+TZ19840324                                           The Wiz    1984-03-24     Stephanie MillsLunt-Fontanne Theatre 4.9
+TE20020418                          Thoroughly Modern Millie    2002-04-18       Sutton Foster  Marquis Theatre 4.7
+WN19530225                                    Wonderful Town    1953-02-25    Rosiland RussellWinter Garden Theatre 4.3
+WN20031123                                    Wonderful Town    2003-11-23        Donna MurphyAl Hirschfeld Theatre 4.3
+
+Enter an option: s
+Enter a Musical ID: defeege
+Not Found!
+
+Enter an option: H
+***************Muscial Menu*****************************
+M - Print Unsorted list
+P - Print the list by the ID of musical (inorder)
+G - Print Good Hash Table and Statics
+B - Print Bad Hash Table and Statics
+T - Print the list by musical name
+S - Search by the primary key (ID of the musical)
+N - Search by the secondary key (musical name)
+I - Insert a new musical
+D - Delete the musicial
+H - Help: Show the meanu again
+U - Undo Delete
+R - Delete Root
+O - Save to outfile
+Z - Print Indent Tree
+E - Exit.
+**********************************************************
+
+
+Enter an option: The Phantom of the Opera
+Invalid option
+
+Enter an option: Invalid option
+
+Enter an option: Invalid option
+
+Enter an option: Invalid option
+
+Enter an option: Invalid option
+
+Enter an option: n
+Enter a Musical title: The Phantom of the Opera
+TA19880126                          The Phantom of the Opera    1988-01-26迈克尔·克劳福德（Majestic Theatre） 4.9
+TA20111020                          The Phantom of the Opera    2011-10-20              芮笛                  4.6
+Found!
+
+Enter an option: i
+Please enter the title of new musical:
+Man of La Mancha
+Please enter the date of new musical:(YYYY-MM-DD)
+2018-08-07
+Please enter the performer of new musical:
+刘阳
+Please enter the theatre of new musical:
+YunFeng Theatre
+Please enter the rate of new musical:
+4.2
+MA20180807 Saved
+
+Enter an option: i
+Please enter the title of new musical:
+Man of La Mancha
+Please enter the date of new musical:(YYYY-MM-DD)
+2018-08-07
+Please enter the performer of new musical:
+刘阳
+Please enter the theatre of new musical:
+YunFeng Theatre
+Please enter the rate of new musical:
+4.2
+MA20180807 already exists!
+
+Enter an option: r
+
+Delete root for primary tree
+KE19520708                                      Kiss Me Kate    1952-07-08        Holly Harris Broadway Theatre 4.2
+
+Delete root for secondary tree
+KE19991118                                      Kiss Me Kate    1999-11-18        Marin MazzieMartin Beck Theatre 4.7
+Success!
+
+Enter an option: H
+***************Muscial Menu*****************************
+M - Print Unsorted list
+P - Print the list by the ID of musical (inorder)
+G - Print Good Hash Table and Statics
+B - Print Bad Hash Table and Statics
+T - Print the list by musical name
+S - Search by the primary key (ID of the musical)
+N - Search by the secondary key (musical name)
+I - Insert a new musical
+D - Delete the musicial
+H - Help: Show the meanu again
+U - Undo Delete
+R - Delete Root
+O - Save to outfile
+Z - Print Indent Tree
+E - Exit.
+**********************************************************
+
+
+Enter an option: s
+Enter a Musical ID: KE19991118
+Not Found!
+
+Enter an option: d
+--Please enter the key of musical you want to delete
+KE19520708
+NOT FOUND!
+
+Enter an option: z
+Print indent trees
+Tree 1:
+Level 0. KE19520708
+Level 1. SC19490407
+Level 2. SC19550504
+Level 3. SC20080403
+Level 4. TI19510329
+Level 5. TI19770305
+Level 6. TI19850107
+Level 7. TI19960411
+Level 8. WN19530225
+Level 9. WN20031123
+Level 9. TN19571219
+Level 10. TN19800605
+Level 11. TZ19750105
+Level 12. TZ19840324
+Level 12. TN20110324
+Level 13. TN20140916
+Level 5. TE19540313
+Level 6. TE20020418
+Level 7. TG19971113
+Level 8. TG20160616
+Level 6. TC19591106
+Level 7. TC19610518
+Level 8. TC19980312
+Level 9. TC20180809
+Level 10. TD19851202
+Level 11. TD20121129
+Level 7. ST19790301
+Level 8. ST19890914
+Level 9. ST20051103
+Level 10. ST20110515
+Level 11. ST20140308
+Level 12. ST20170214
+Level 13. ST20190202
+Level 14. TA19880126
+Level 15. TA20111020
+Level 10. ST20011031
+Level 8. SD20110706
+Level 9. SD20120804
+Level 10. SD20170209
+Level 11. SG20120314
+Level 12. SG20170513
+Level 2. MY19560315
+Level 3. MY19760325
+Level 4. MY19810818
+Level 5. MY19931209
+Level 6. MY20090520
+Level 7. MY20180315
+Level 8. NE19820509
+Level 9. NE19920607
+Level 10. NE19961212
+Level 11. NE20030410
+Level 12. RT20071016
+Level 13. PN19940509
+Level 14. RT19960429
+Level 15. RT19980421
+Level 15. QQ20150408
+Level 16. QQ20160813
+Level 16. QQ20131016
+Level 17. QQ20130823
+Level 14. OE20120318
+Level 15. OE20160506
+Level 3. MA20120530
+Level 4. MT20050214
+Level 5. MA20180807
+Level 4. MA20021205
+Level 5. MA19920424
+Level 6. MA19770915
+Level 7. MA19720622
+Level 8. MA19651122
+Level 9. LS19830821
+Level 10. LS20041009
+Level 11. LS20100418
+Level 12. LS20111003
+Level 13. LS20140627
+Level 14. LS20170228
+Level 15. LS20180808
+Level 13. LS20110606
+Level 12. LS20061109
+Level 13. LS20090912
+Level 10. KN20100713
+Level 11. KS20130404
+Level 12. KS20150821
+Level 13. KS20180830
+Level 14. KS20190405
+Level 1. GS19501124
+Level 2. GS19550420
+Level 3. GS19650428
+Level 4. GS19760721
+Level 5. GS19920414
+Level 6. GS20090301
+Level 7. GS20090731
+Level 8. HG19611014
+Level 9. HG19950323
+Level 10. HG20150109
+Level 11. HY19751106
+Level 12. HY19780305
+Level 13. HY19951019
+Level 14. HY20100423
+Level 15. HY20170420
+Level 16. JS20160701
+Level 17. IS20070218
+Level 18. IS20080309
+Level 19. IS20160804
+Level 20. IS20181024
+Level 16. HY20161207
+Level 15. HY20020815
+Level 11. HG19960621
+Level 2. DS19550505
+Level 3. DS19940303
+Level 4. FF19640922
+Level 5. FF19761228
+Level 6. FF19810709
+Level 7. FF19901118
+Level 8. FF20040226
+Level 5. EA19790925
+Level 6. EA19801223
+Level 3. BE20091015
+Level 4. CT19680228
+Level 5. CT20140321
+Level 6. CT20170215
+Level 7. CY19700426
+Level 8. CY19930411
+Level 9. CY19951005
+Level 10. CY20170813
+Level 6. CT19871022
+Level 5. CT19661120
+Level 6. CS19821007
+Level 7. CS20110401
+Level 8. CS20130809
+Level 8. CS19891211
+Level 7. BR19850425
+Level 8. BR20030724
+Level 8. BL20071113
+Level 9. BL20081113
+Level 4. BE19600414
+Level 5. AE19780503
+Level 6. AE20061005
+Level 7. AE20190117
+Level 8. AN19780509
+Level 9. AN19780208
+Level 8. AE20170605
+Level 6. AC19730225
+Level 7. AC19901107
+Level 8. AC20091213
+Level 9. AE19750725
+Level 10. AE19770421
+Level 9. AC19950926
+
+Tree 2:
+Level 0. KE19991118
+Level 1. SC19490407
+Level 2. SC19550504
+Level 3. SC20080403
+Level 4. TI19510329
+Level 5. TI19770305
+Level 6. TI19850107
+Level 7. TI19960411
+Level 8. WN19530225
+Level 9. WN20031123
+Level 9. TE19540313
+Level 10. TC19591106
+Level 11. TC19610518
+Level 12. TC19980312
+Level 13. TC20180809
+Level 14. TZ19750105
+Level 15. TZ19840324
+Level 16. TE20020418
+Level 11. TA19880126
+Level 12. TA20111020
+Level 10. TN19571219
+Level 11. TN19800605
+Level 12. TD19851202
+Level 13. TD20121129
+Level 11. TG19971113
+Level 12. TG20160616
+Level 5. ST19790301
+Level 6. ST19890914
+Level 7. ST20051103
+Level 8. ST20110515
+Level 9. ST20011031
+Level 10. ST20140308
+Level 11. ST20170214
+Level 12. ST20190202
+Level 13. TN20110324
+Level 14. TN20140916
+Level 6. SD20110706
+Level 7. SD20120804
+Level 8. SD20170209
+Level 7. SG20120314
+Level 8. SG20170513
+Level 2. MY19560315
+Level 3. MY19760325
+Level 4. MY19810818
+Level 5. MY19931209
+Level 6. MY20090520
+Level 7. MY20180315
+Level 8. NE19820509
+Level 9. NE19920607
+Level 10. NE19961212
+Level 11. NE20030410
+Level 12. RT20071016
+Level 13. RT19960429
+Level 14. RT19980421
+Level 13. PN19940509
+Level 14. QQ20150408
+Level 15. QQ20131016
+Level 16. QQ20130823
+Level 17. QQ20160813
+Level 14. OE20120318
+Level 15. OE20160506
+Level 3. MA20120530
+Level 4. MA20021205
+Level 5. MA19920424
+Level 6. MA19770915
+Level 7. MA19720622
+Level 8. MA19651122
+Level 9. MT20050214
+Level 10. MA20180807
+Level 4. LS19830821
+Level 5. LS20041009
+Level 6. LS20100418
+Level 7. LS20061109
+Level 8. LS20111003
+Level 9. LS20090912
+Level 10. LS20110606
+Level 11. LS20140627
+Level 12. LS20170228
+Level 13. LS20180808
+Level 5. KN20100713
+Level 1. GS19501124
+Level 2. GS19550420
+Level 3. GS19650428
+Level 4. GS19760721
+Level 5. GS19920414
+Level 6. GS20090301
+Level 7. GS20090731
+Level 8. HG19611014
+Level 9. HG19950323
+Level 10. HG20150109
+Level 11. HG19960621
+Level 12. JS20160701
+Level 13. KS20130404
+Level 14. KS20150821
+Level 15. KS20180830
+Level 16. KS20190405
+Level 13. IS20070218
+Level 14. IS20080309
+Level 15. IS20160804
+Level 16. IS20181024
+Level 9. HY19751106
+Level 10. HY19780305
+Level 11. HY19951019
+Level 12. HY20100423
+Level 13. HY20170420
+Level 10. HY20020815
+Level 11. HY20161207
+Level 2. DS19550505
+Level 3. DS19940303
+Level 4. FF19640922
+Level 5. FF19761228
+Level 6. FF19810709
+Level 7. FF19901118
+Level 8. FF20040226
+Level 5. EA19790925
+Level 6. EA19801223
+Level 3. BE20091015
+Level 4. BE19600414
+Level 5. CT19680228
+Level 6. CT20140321
+Level 7. CT19661120
+Level 8. CT19871022
+Level 9. CT20170215
+Level 10. CY19700426
+Level 11. CY19930411
+Level 12. CY19951005
+Level 13. CY20170813
+Level 11. CS19821007
+Level 12. CS20110401
+Level 13. CS20130809
+Level 14. CS19891211
+Level 4. AE19780503
+Level 5. AE19770421
+Level 6. AE20170605
+Level 7. BR19850425
+Level 8. BR20030724
+Level 9. BL20071113
+Level 10. BL20081113
+Level 5. AC19730225
+Level 6. AC19901107
+Level 7. AC20091213
+Level 8. AC19950926
+Level 9. AN19780509
+Level 10. AN19780208
+Level 6. AE19750725
+Level 7. AE20061005
+Level 8. AE20190117
+
+
+Enter an option: rp
+Invalid option
+
+Enter an option: G
+~~~Display Hash Table~~~~
+Bucket  Item    ID
+======  ====  ===========
+0      0
+1      2    MA19770915 -> NE20030410
+2      1    HY19951019
+3      0
+4      0
+5      1    GS19650428
+6      1    LS20111003
+7      2    CT19680228 -> PN19940509
+8      0
+9      1    ST20011031
+10      1    CS20110401
+11      0
+12      0
+13      0
+14      0
+15      0
+16      0
+17      0
+18      1    AC19950926
+19      4    MY19810818 -> MA20120530 -> AN19780509 -> EA19790925
+20      0
+21      1    MA20021205
+22      0
+23      0
+24      0
+25      1    ST19890914
+26      0
+27      0
+28      0
+29      0
+30      2    WN20031123 -> ST20051103
+31      2    AE20061005 -> SG20120314
+32      1    RT19960429
+33      0
+34      0
+35      1    CT20140321
+36      0
+37      0
+38      0
+39      1    GS20090301
+40      1    BL20071113
+41      1    TN20110324
+42      0
+43      1    SC20080403
+44      0
+45      2    HY20100423 -> BL20081113
+46      1    ST20190202
+47      2    KN20100713 -> KS20130404
+48      2    AC20091213 -> MT20050214
+49      1    QQ20131016
+50      0
+51      0
+52      0
+53      1    HY20170420
+54      1    BE20091015
+55      2    FF20040226 -> SD20120804
+56      2    HG19611014 -> JS20160701
+57      0
+58      0
+59      0
+60      0
+61      2    SD20110706 -> SG20170513
+62      2    ST20110515 -> ST20170214
+63      0
+64      0
+65      1    OE20120318
+66      3    MY20090520 -> EA19801223 -> IS20181024
+67      1    MA19651122
+68      2    RT20071016 -> TE20020418
+69      3    HG20150109 -> TD19851202 -> LS20110606
+70      0
+71      4    TE19540313 -> BE19600414 -> CT20170215 -> LS20041009
+72      0
+73      3    CT19661120 -> TD20121129 -> OE20160506
+74      2    GS19501124 -> KS20150821
+75      1    KE19481230
+76      2    AE20170605 -> LS20100418
+77      1    AE20190117
+78      1    GS19550420
+79      1    BR20030724
+80      1    QQ20130823
+81      0
+82      1    ST20140308
+83      1    SD20170209
+84      0
+85      2    MA19720622 -> AC19901107
+86      1    KS20190405
+87      3    NE19961212 -> HY20161207 -> QQ20160813
+88      3    MY20180315 -> LS20061109 -> KS20180830
+89      2    SC19550504 -> HY20020815
+90      3    TI19960411 -> TG20160616 -> IS20160804
+91      5    GS20090731 -> CY19930411 -> AC19730225 -> AE19770421 -> QQ20150408
+92      0
+93      3    DS19940303 -> ST19790301 -> IS20070218
+94      1    WN19530225
+95      0
+96      2    TC19980312 -> TG19971113
+97      2    MA19920424 -> CT19871022
+98      1    LS20090912
+99      0
+100      2    CY20170813 -> CS19821007
+101      1    TZ19750105
+102      1    HG19950323
+103      2    TN19800605 -> CS19891211
+104      0
+105      4    TC19591106 -> FF19901118 -> AE19780503 -> LS20170228
+106      2    TI19850107 -> IS20080309
+107      2    GS19920414 -> CY19951005
+108      2    TI19770305 -> TN20140916
+109      2    LS20140627 -> MA20180807
+110      1    HG19960621
+111      0
+112      0
+113      0
+114      1    DS19550505
+115      1    HY19751106
+116      0
+117      3    TC19610518 -> FF19640922 -> LS19830821
+118      0
+119      2    MY19560315 -> RT19980421
+120      2    CS20130809 -> TA19880126
+121      3    GS19760721 -> CY19700426 -> TZ19840324
+122      1    TI19510329
+123      0
+124      0
+125      1    SC19490407
+126      2    NE19920607 -> TA20111020
+127      0
+128      0
+129      2    TC20180809 -> HY19780305
+130      0
+131      0
+132      0
+133      1    NE19820509
+134      1    BR19850425
+135      1    MY19760325
+136      1    LS20180808
+137      0
+138      2    AE19750725 -> AN19780208
+139      0
+140      0
+141      0
+142      1    FF19761228
+143      1    FF19810709
+144      0
+145      0
+146      0
+147      1    MY19931209
+148      1    TN19571219
+-------STAT-------
+Size 149
+LoadFactor: 0.583893
+LongestPath: 5
+Total Collsion: 60
+-------STAT-------
+
+Enter an option: B
+~~~Display Hash Table~~~~
+Bucket  Item    ID
+======  ====  ===========
+0      6    CT20140321 -> ST20051103 -> ST20140308 -> LS20140627 -> MT20050214 -> TN20140916
+1      5    HG20150109 -> AE20061005 -> LS20061109 -> QQ20150408 -> KS20150821
+2      9    RT20071016 -> TG20160616 -> HY20161207 -> QQ20160813 -> JS20160701 -> IS20070218 -> IS20160804 -> BL20071113 -> OE20160506
+3     11    HY20170420 -> SC20080403 -> CT20170215 -> CY20170813 -> AE20170605 -> ST20170214 -> LS20170228 -> SD20170209 -> SG20170513 -> IS20080309 -> BL20081113
+4     11    GS20090301 -> GS20090731 -> MY20090520 -> MY20180315 -> BE20091015 -> TC20180809 -> AC20091213 -> LS20090912 -> LS20180808 -> IS20181024 -> KS20180830
+5      3    AE20190117 -> ST20190202 -> KS20190405
+6      0
+7      0
+8      0
+9      1    GS19501124
+10      2    TI19510329 -> BE19600414
+11      3    TC19610518 -> HG19611014 -> CY19700426
+12      3    WN19530225 -> TN19800605 -> EA19801223
+13      6    TE19540313 -> MY19810818 -> FF19810709 -> FF19901118 -> MA19720622 -> AC19901107
+14      7    DS19550505 -> FF19640922 -> SC19550504 -> GS19550420 -> AC19730225 -> NE19820509 -> CS19821007
+15      7    GS19920414 -> MY19560315 -> MA19920424 -> GS19650428 -> MA19651122 -> NE19920607 -> LS19830821
+16      9    MY19931209 -> TN19571219 -> HY19751106 -> KE19481230 -> CT19661120 -> CY19930411 -> TZ19750105 -> TZ19840324 -> AE19750725
+17      9    GS19760721 -> TI19850107 -> DS19940303 -> MY19760325 -> FF19761228 -> SC19490407 -> BR19850425 -> TD19851202 -> PN19940509
+18      9    TI19770305 -> TC19591106 -> HG19950323 -> CT19680228 -> HY19951019 -> MA19770915 -> CY19951005 -> AC19950926 -> AE19770421
+19      9    TI19960411 -> HG19960621 -> HY19780305 -> CT19871022 -> AE19780503 -> AN19780509 -> AN19780208 -> NE19961212 -> RT19960429
+20      4    ST19790301 -> EA19790925 -> TA19880126 -> TG19971113
+21      4    TC19980312 -> ST19890914 -> CS19891211 -> RT19980421
+22      0
+23      0
+24      0
+25      0
+26      0
+27      0
+28      0
+29      0
+30      0
+31      0
+32      0
+33      0
+34      0
+35      0
+36      0
+37      0
+38      0
+39      0
+40      0
+41      0
+42      0
+43      0
+44      0
+45      0
+46      0
+47      0
+48      0
+49      0
+50      0
+51      0
+52      0
+53      0
+54      0
+55      0
+56      0
+57      0
+58      0
+59      0
+60      0
+61      0
+62      0
+63      0
+64      0
+65      0
+66      0
+67      0
+68      0
+69      0
+70      0
+71      0
+72      0
+73      0
+74      0
+75      0
+76      0
+77      0
+78      0
+79      0
+80      0
+81      0
+82      0
+83      0
+84      0
+85      0
+86      0
+87      0
+88      0
+89      0
+90      0
+91      0
+92      0
+93      0
+94      0
+95      0
+96      0
+97      0
+98      0
+99      0
+100      0
+101      0
+102      0
+103      0
+104      0
+105      0
+106      0
+107      0
+108      0
+109      0
+110      0
+111      0
+112      0
+113      0
+114      0
+115      0
+116      0
+117      0
+118      0
+119      0
+120      0
+121      0
+122      0
+123      0
+124      0
+125      0
+126      0
+127      0
+128      0
+129      0
+130      0
+131      0
+132      0
+133      0
+134      0
+135      0
+136      0
+137      0
+138      0
+139      0
+140      0
+141      0
+142      0
+143      0
+144      0
+145      4    HY20100423 -> ST20011031 -> LS20100418 -> KN20100713
+146     10    MA20021205 -> ST20110515 -> CS20110401 -> LS20111003 -> LS20110606 -> TA20111020 -> SD20110706 -> TE20020418 -> HY20020815 -> TN20110324
+147      8    WN20031123 -> MA20120530 -> NE20030410 -> BR20030724 -> TD20121129 -> SD20120804 -> SG20120314 -> OE20120318
+148      6    FF20040226 -> CS20130809 -> LS20041009 -> QQ20131016 -> QQ20130823 -> KS20130404
+-------STAT-------
+Size 149
+LoadFactor: 0.154362
+LongestPath: 11
+Total Collsion: 123
+-------STAT-------
+
+Enter an option: r
+
+Delete root for primary tree
+KN20100713                          Kiss Of The Spider Woman    2010-07-13      Alexis FishmanThe Darlinghust Theatre   4
+
+Delete root for secondary tree
+LS19830821                                La Cage Aux Folles    1983-08-21          Gene Barry   Palace Theatre   4
+Success!
+
+Enter an option: u
+LS19830821                                La Cage Aux Folles    1983-08-21          Gene Barry   Palace Theatre   4
+UNDO SUCCESSED
+
+Enter an option: u
+KN20100713                          Kiss Of The Spider Woman    2010-07-13      Alexis FishmanThe Darlinghust Theatre   4
+UNDO SUCCESSED
+
+Enter an option: i
+Please enter the title of new musical:
+Man of La Mancha
+Please enter the date of new musical:(YYYY-MM-DD)
+2018-08-07
+Please enter the performer of new musical:
+刘阳
+Please enter the theatre of new musical:
+YunFeng Theatre
+Please enter the rate of new musical:
+4.2
+MA20180807 already exists!
+
+Enter an option: H
+***************Muscial Menu*****************************
+M - Print Unsorted list
+P - Print the list by the ID of musical (inorder)
+G - Print Good Hash Table and Statics
+B - Print Bad Hash Table and Statics
+T - Print the list by musical name
+S - Search by the primary key (ID of the musical)
+N - Search by the secondary key (musical name)
+I - Insert a new musical
+D - Delete the musicial
+H - Help: Show the meanu again
+U - Undo Delete
+R - Delete Root
+O - Save to outfile
+Z - Print Indent Tree
+E - Exit.
+**********************************************************
+
+
+Enter an option: o
+FILED SAVED
+
+Enter an option: u
+The list is empty!
+
+Enter an option: d
+--Please enter the key of musical you want to delete
+KN20100713
+Deleted!
+
+Enter an option: n
+Enter a Musical title: Man of La Mancha
+MA20120530                                  Man of La Mancha    2012-05-30Joseph Graves 约瑟夫·格雷夫斯                  4.4
+MA20021205                                  Man of La Mancha    2002-12-05Mary Elizabeth MastrantonioMartin Beck Theatre 4.3
+MA19920424                                  Man of La Mancha    1992-04-24       Sheena Easton  Marquis Theatre 4.2
+MA19770915                                  Man of La Mancha    1977-09-15       Richard Kiley   Palace Theatre 4.3
+MA19720622                                  Man of La Mancha    1972-06-22         Joan DienerVivian Beaumont Theatre 4.3
+MA19651122                                  Man of La Mancha    1965-11-22         Joan DienerANTA Washington Square Theatre 4.7
+MA20180807                                  Man of La Mancha    2018-08-07            liuyang   YunFeng Theatre 4.2
+Found!
+
+Enter an option: a
+
+Team No.3
+Programmer: Zixuan Chen & Peicong Wu & Peng Ge &
+Mengxue Lei & Yuan Bian
+
+Enter an option: e
+FILED SAVED
+Program ended with exit code: 0
